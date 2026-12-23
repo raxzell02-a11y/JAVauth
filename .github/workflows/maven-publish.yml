@@ -23,10 +23,10 @@ jobs:
           cache: maven
 
       - name: Build with Maven
-        run: mvn -B clean package --file pom.xml
+        run: mvn -B clean package --file JavaCrackAuth/pom.xml  # <-- DIUBAH
 
       - name: Upload JAR Artifact
         uses: actions/upload-artifact@v4
         with:
           name: JavaCrackAuth-JAR
-          path: target/*.jar
+          path: JavaCrackAuth/target/*.jar  # <-- DIUBAH
