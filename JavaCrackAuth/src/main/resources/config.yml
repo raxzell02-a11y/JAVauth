@@ -1,0 +1,15 @@
+settings:
+  login-timeout-seconds: 120 # 2 menit
+  max-attempts: 3
+  bedrock-prefix: "."
+  antibot:
+    enabled: true
+    max-joins-per-5s: 5
+    min-name-length: 3
+    max-name-length: 16
+messages:
+  kick-dot-prefix: "&cUsername tidak boleh diawali titik (.)!\n&7Awalan titik khusus untuk pemain Bedrock."
+  kick-premium-taken: "&cAkun ini sudah terpakai di akun Premium!\n&7Silakan ganti username kamu untuk masuk sebagai Crack."
+  kick-timeout: "&cWaktu login habis (2 menit)! Silakan masuk kembali."
+  kick-wrong-pass: "&cPassword salah! Silakan coba lagi."
+  kick-antibot: "&cTerdeteksi serangan bot! Silakan coba masuk beberapa saat lagi."

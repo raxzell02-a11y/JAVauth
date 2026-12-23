@@ -1,0 +1,14 @@
+name: JavaCrackAuth
+version: 1.0.0
+main: id.server.auth.JavaCrackAuth
+api-version: '1.20'
+description: Custom Auth untuk Java Crack, Auto-login Premium & Bedrock, plus Anti-Bot.
+softdepend: [Floodgate, FastLogin]
+commands:
+  jcauth:
+    description: Command admin untuk mengelola password Java Crack.
+    permission: jcauth.admin
+    usage: /jcauth <reset|setpass|unregister|reload> <player> [password]
+  gantipass:
+    description: Ganti password untuk pemain Java Crack.
+    usage: /gantipass <password_lama> <password_baru>
